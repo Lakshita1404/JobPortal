@@ -107,5 +107,5 @@ This project is for educational and demonstration purposes.
 
 ## 🙋‍♀️ Author
 
-**Neha**  
+**Lakshita**  
 [GitHub Profile](https://github.com/Lakshita1404)
